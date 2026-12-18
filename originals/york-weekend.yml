@@ -1,0 +1,41 @@
+slug: york-weekend
+title: York Weekend
+visited: 2026-11-13
+remote: 'weird300:'
+archived_on: 2026-12-18
+files:
+- site_file: 01.jpg
+  archived: 2026-11-13-york-weekend-01.jpg
+  source: york-1.jpg
+  bytes: 8154858
+  md5: fb55c35a83bcdddf43e9cc3101d09369
+  width: 3024
+  height: 4032
+- site_file: 02.jpg
+  archived: 2026-11-13-york-weekend-02.jpg
+  source: york-2.jpg
+  bytes: 4775550
+  md5: 025243ab4e7b6772c314388f467b4d8c
+  width: 2581
+  height: 3437
+- site_file: 03.jpg
+  archived: 2026-11-13-york-weekend-03.jpg
+  source: york-3.jpg
+  bytes: 6608838
+  md5: aa7fae7a74b35184b3c1507fe65f3856
+  width: 3024
+  height: 4032
+- site_file: 04.jpg
+  archived: 2026-11-13-york-weekend-04.jpg
+  source: york-4.jpg
+  bytes: 9489068
+  md5: 52c4802aea7c486dd47cc64c0cc2f168
+  width: 3472
+  height: 4624
+- site_file: 05.jpg
+  archived: 2026-11-13-york-weekend-05.jpg
+  source: york-5.jpg
+  bytes: 8288531
+  md5: a0bbba4a70a94437bed13a724fbdd560
+  width: 3472
+  height: 4624
