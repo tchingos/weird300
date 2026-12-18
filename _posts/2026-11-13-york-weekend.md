@@ -18,9 +18,10 @@ photos:
   caption: "Emma and me at clip and climb, with the climbing walls behind us."
 - file: 04.jpg
   shape: portrait
-  caption: "Our salmon avocado rolls at the sushi bar."
+  caption: "Emma's salmon avocado roll at the sushi bar."
 - file: 05.jpg
   shape: portrait
+  focus: "50% 85%"
   caption: "The hotel lobby staircase and Christmas tree."
 ---
 
