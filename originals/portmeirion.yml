@@ -1,0 +1,41 @@
+slug: portmeirion
+title: Portmeirion
+visited: 2026-11-28
+remote: 'weird300:'
+archived_on: 2026-12-18
+files:
+- site_file: 01.jpg
+  archived: 2026-11-28-portmeirion-01.jpg
+  source: portmerion-1.jpg
+  bytes: 6372254
+  md5: e2996aa8755748258d012bb6f55b9296
+  width: 4032
+  height: 3024
+- site_file: 02.jpg
+  archived: 2026-11-28-portmeirion-02.jpg
+  source: portmerion-2.jpg
+  bytes: 11687916
+  md5: 0cc5f02ccd6aaddbe7861ed125e6b316
+  width: 3295
+  height: 4388
+- site_file: 03.jpg
+  archived: 2026-11-28-portmeirion-03.jpg
+  source: portmerion-3.jpg
+  bytes: 5791249
+  md5: f78c520ea99f5033249ae076dca4aed6
+  width: 3024
+  height: 4032
+- site_file: 04.jpg
+  archived: 2026-11-28-portmeirion-04.jpg
+  source: portmerion-4.jpg
+  bytes: 15368217
+  md5: 70639baa9a6ac64a3fa2b944548327c9
+  width: 4624
+  height: 3472
+- site_file: 05.jpg
+  archived: 2026-11-28-portmeirion-05.jpg
+  source: portmerion-5.jpg
+  bytes: 13566578
+  md5: e37dbf434cfe995958ba801d083aa52b
+  width: 3472
+  height: 4624
