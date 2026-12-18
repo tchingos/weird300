@@ -14,6 +14,7 @@ summary: An Italianate village built on a Welsh estuary over fifty years, visite
 photos:
 - file: 01.jpg
   shape: landscape
+  focus: "30% 50%"
   caption: "Jillian, Emma, and me above the estuary, with Portmeirion's waterfront below us."
 - file: 02.jpg
   shape: portrait
