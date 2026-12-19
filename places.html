@@ -36,7 +36,7 @@ permalink: /places/
     <h2 class="section-title">{{ category.name }} <span>{{ group.items.size | default: 0 }}</span></h2>
     {% if group %}
     <ul class="cards">
-      {% for place in group.items %}<li data-category="{{ place.category | escape }}" data-visited="{{ place.visited | date: '%Y-%m-%d' }}" data-search="{{ place.title | append: ' ' | append: place.region | append: ' ' | append: place.summary | strip_newlines | downcase | escape }}">{% include place-card.html place=place %}</li>{% endfor %}
+      {% for place in group.items %}<li data-category="{{ place.category | escape }}" data-visited="{{ place.visited | date: '%Y-%m-%d' }}" data-order="{{ place.order | default: 0 }}" data-search="{{ place.title | append: ' ' | append: place.region | append: ' ' | append: place.summary | strip_newlines | downcase | escape }}">{% include place-card.html place=place %}</li>{% endfor %}
     </ul>
     {% else %}
     <p class="empty">None yet.</p>

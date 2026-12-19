@@ -21,18 +21,23 @@
     .map(function (chip) { return chip.getAttribute("data-category"); })
     .filter(function (name) { return name; });
 
-  // Every card, collected once, newest visit first.
+  // Every card, collected once, newest visit first. Same-day ties break on
+  // the `order` field (the later visit that day sorts first), not DOM
+  // position, since DOM order follows category grouping and says nothing
+  // about which visit happened first.
   var items = [].slice.call(results.querySelectorAll("li[data-category]")).map(function (li, index) {
     return {
       el: li,
       index: index,
       category: li.getAttribute("data-category"),
       visited: li.getAttribute("data-visited") || "",
+      order: parseInt(li.getAttribute("data-order"), 10) || 0,
       text: li.getAttribute("data-search") || ""
     };
   });
   items.sort(function (a, b) {
     if (a.visited !== b.visited) return a.visited < b.visited ? 1 : -1;
+    if (a.order !== b.order) return b.order - a.order;
     return a.index - b.index;
   });
 
