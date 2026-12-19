@@ -18,7 +18,6 @@ photos:
   caption: "Emma at the top of Arthur's Seat, with Edinburgh spread out below us."
 - file: 04.jpg
   shape: portrait
-  focus: "50% 0%"
   caption: "Emma pointing back up at the summit we'd just climbed."
 - file: 05.jpg
   shape: landscape
