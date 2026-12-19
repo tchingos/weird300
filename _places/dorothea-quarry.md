@@ -12,6 +12,9 @@ lat: 53.0545
 lng: -4.2439
 summary: A flooded slate quarry near Talysarn, with ruined quarrymen's buildings, an old Cornish beam engine house, and a lake divers still come to explore.
 photos:
+- file: 05.jpg
+  shape: landscape
+  caption: "The flooded main pit, with the mountains of Snowdonia behind it."
 - file: 01.jpg
   shape: landscape
   focus: "70% 50%"
@@ -25,9 +28,6 @@ photos:
 - file: 04.jpg
   shape: portrait
   caption: "Me at the old engine house, which once held a Cornish beam engine pumping water out of the pit."
-- file: 05.jpg
-  shape: landscape
-  caption: "The flooded main pit, with the mountains of Snowdonia behind it."
 ---
 
 The second stop on our North Wales weekend was Dorothea Quarry. We spent an hour and a half walking the path around the lake at the centre of this vast old slate quarry near the sleepy village of Talysarn in the Nantlle Valley. It was a short walk from the village, through heavy rain and some genuinely huge puddles, but the place was so strange and striking that none of us minded. None of us really knew what to expect going in, but we were completely enchanted by everything we found.
