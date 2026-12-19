@@ -7,17 +7,18 @@ lng: -3.1981
 published: 2026-12-19
 with: Jillian, Emma
 photos:
-- file: 01.jpg
-  shape: portrait
-  caption: "Emma and me in our tiny Caledonian Sleeper cabin."
 - file: 02.jpg
   shape: landscape
   caption: "The Balmoral Hotel, where we stayed for the weekend."
+- file: 01.jpg
+  shape: portrait
+  caption: "Emma and me in our tiny Caledonian Sleeper cabin."
 - file: 03.jpg
   shape: landscape
   caption: "Emma at the top of Arthur's Seat, with Edinburgh spread out below us."
 - file: 04.jpg
   shape: portrait
+  focus: "50% 0%"
   caption: "Emma pointing back up at the summit we'd just climbed."
 - file: 05.jpg
   shape: landscape
