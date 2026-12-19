@@ -14,6 +14,7 @@ summary: A flooded slate quarry near Talysarn, with ruined quarrymen's buildings
 photos:
 - file: 01.jpg
   shape: landscape
+  focus: "70% 50%"
   caption: "Jillian, Emma, and me in front of one of the quarry's huge slate tips."
 - file: 02.jpg
   shape: landscape
