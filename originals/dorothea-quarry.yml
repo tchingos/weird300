@@ -1,0 +1,41 @@
+slug: dorothea-quarry
+title: Dorothea Quarry
+visited: 2026-11-28
+remote: 'weird300:'
+archived_on: 2026-12-19
+files:
+- site_file: 01.jpg
+  archived: 2026-11-28-dorothea-quarry-01.jpg
+  source: slate-quarry-2.jpg
+  bytes: 7085066
+  md5: ca8009bca464ceaddc677b8bdd2f9b80
+  width: 4032
+  height: 3024
+- site_file: 02.jpg
+  archived: 2026-11-28-dorothea-quarry-02.jpg
+  source: slate-quarry-1.jpg
+  bytes: 12580447
+  md5: 9e0e94c0fb600dffa933a776d5bff0bc
+  width: 4624
+  height: 3472
+- site_file: 03.jpg
+  archived: 2026-11-28-dorothea-quarry-03.jpg
+  source: slate-quarry-3.jpg
+  bytes: 17349853
+  md5: 2fafce4ae2ebd5d0e2bd70bdda3d2d47
+  width: 4624
+  height: 3472
+- site_file: 04.jpg
+  archived: 2026-11-28-dorothea-quarry-04.jpg
+  source: slate-quarry-4.jpg
+  bytes: 5977955
+  md5: bb04cc5abced0e227a4db1a425bcf075
+  width: 3024
+  height: 4032
+- site_file: 05.jpg
+  archived: 2026-11-28-dorothea-quarry-05.jpg
+  source: slate-quarry-5.jpg
+  bytes: 10238363
+  md5: 837cb719bd240f52a50847838245b268
+  width: 4280
+  height: 3342
