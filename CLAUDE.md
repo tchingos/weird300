@@ -6,6 +6,24 @@ https://tchingos.github.io/weird300/ from the `main` branch of
 `tchingos/weird300`. GitHub Pages builds it with Jekyll; there is no local
 Jekyll install, so the live build is the real test.
 
+## Session orientation
+
+Before starting non-trivial work in this repo, check sendit, the local
+coding-agent platform (CLI `sendit`, already on PATH if it's installed):
+
+```sh
+sendit call service_interface::knowledge_service::search '{"query": "<what you are about to do>", "top_k": 8}'
+sendit call service_interface::session_ledger_service::search_event_content '{"query": "<topic>", "limit": 8}'
+```
+
+The first reaches `weird300`, a knowledge base of project-specific lessons,
+judgment calls, and reusable scripts kept in the private `tchingos/tim-knowledge`
+repo (not this one) — things learned along the way that this file doesn't
+cover. The second recalls what actually happened in prior sessions on this
+project, so you're not asking Tim to re-explain where things left off. If
+`sendit` isn't running (`sendit health` checks), skip this and work from this
+file alone.
+
 ## Writing rules (apply to every word that ends up on the site)
 
 - Never use em dashes or en dashes. Use a full stop, a colon, or a comma.
