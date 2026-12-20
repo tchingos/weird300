@@ -1,0 +1,55 @@
+slug: porth-wen-brickworks
+title: Porth Wen Brickworks
+visited: 2026-11-29
+remote: 'weird300:'
+archived_on: 2026-12-20
+files:
+- site_file: 01.jpg
+  archived: 2026-11-29-porth-wen-brickworks-01.jpg
+  source: brickworks-7.jpg
+  bytes: 6263622
+  md5: 988ca23e992c94c4904f21f857b6e2bf
+  width: 4032
+  height: 3024
+- site_file: 02.jpg
+  archived: 2026-11-29-porth-wen-brickworks-02.jpg
+  source: brickworks-1.jpg
+  bytes: 12744431
+  md5: 5438cbfe1ceab754db2f1ffaa6b155f0
+  width: 3344
+  height: 4454
+- site_file: 03.jpg
+  archived: 2026-11-29-porth-wen-brickworks-03.jpg
+  source: brickworks-2.jpg
+  bytes: 14070382
+  md5: 9ef3cda469b11917de0638313cd4bef9
+  width: 4624
+  height: 3472
+- site_file: 04.jpg
+  archived: 2026-11-29-porth-wen-brickworks-04.jpg
+  source: brickworks-4.jpg
+  bytes: 10047572
+  md5: db601497fd44bae47cd7de647625de5b
+  width: 3472
+  height: 3980
+- site_file: 05.jpg
+  archived: 2026-11-29-porth-wen-brickworks-05.jpg
+  source: brickworks-3.jpg
+  bytes: 10440571
+  md5: fdcdfb69e741349de749fb981ba44578
+  width: 3472
+  height: 4624
+- site_file: 06.jpg
+  archived: 2026-11-29-porth-wen-brickworks-06.jpg
+  source: brickworks-6.jpg
+  bytes: 13672425
+  md5: 0236067c7fa7eb8b11fb3b13007e3e7c
+  width: 3472
+  height: 4624
+- site_file: 07.jpg
+  archived: 2026-11-29-porth-wen-brickworks-07.jpg
+  source: brickworks-5.jpg
+  bytes: 11684624
+  md5: eec549c264eed8d899e900a7875a8ea0
+  width: 3472
+  height: 4624
