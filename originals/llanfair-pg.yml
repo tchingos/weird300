@@ -1,0 +1,20 @@
+slug: llanfair-pg
+title: Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch
+visited: 2026-11-29
+remote: 'weird300:'
+archived_on: 2026-12-20
+files:
+- site_file: 01.jpg
+  archived: 2026-11-29-llanfair-pg-01.jpg
+  source: welsh-train-stop-1.jpg
+  bytes: 16407681
+  md5: d09c961f0e9a98f3dd1984d24150d3f6
+  width: 4624
+  height: 3472
+- site_file: 02.jpg
+  archived: 2026-11-29-llanfair-pg-02.jpg
+  source: welsh-train-stop-2.jpg
+  bytes: 5577495
+  md5: 74726235b2207f75c35aa0bbb046cd63
+  width: 2549
+  height: 3000
