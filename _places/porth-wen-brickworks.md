@@ -12,15 +12,15 @@ lat: 53.4241
 lng: -4.4067
 summary: An abandoned silica brickworks by the sea on Anglesey, with three beehive kilns that Tatooine fans will recognise.
 photos:
+- file: 03.jpg
+  shape: landscape
+  caption: "The brickworks laid out by the sea, with the sun finally breaking through."
 - file: 01.jpg
   shape: landscape
   caption: "Me, with the brickworks and its old chimney spread out behind me."
 - file: 02.jpg
   shape: portrait
   caption: "Jillian and Emma walking in under umbrellas, right as the rain started to ease."
-- file: 03.jpg
-  shape: landscape
-  caption: "The brickworks laid out by the sea, with the sun finally breaking through."
 - file: 04.jpg
   shape: portrait
   caption: "Emma by one of the beehive kilns. It reminded me of the huts on Tatooine in Star Wars."
