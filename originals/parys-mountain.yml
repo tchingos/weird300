@@ -1,0 +1,48 @@
+slug: parys-mountain
+title: Parys Mountain
+visited: 2026-11-29
+remote: 'weird300:'
+archived_on: 2026-12-20
+files:
+- site_file: 01.jpg
+  archived: 2026-11-29-parys-mountain-01.jpg
+  source: copper-mine-1.jpg
+  bytes: 12647362
+  md5: 4afb8b0fd1055bc0bc7980e4a3e3e2ae
+  width: 4624
+  height: 3472
+- site_file: 02.jpg
+  archived: 2026-11-29-parys-mountain-02.jpg
+  source: copper-mine-2.jpg
+  bytes: 10800031
+  md5: a09047d0354979bab2b7705ea7697866
+  width: 4624
+  height: 3472
+- site_file: 03.jpg
+  archived: 2026-11-29-parys-mountain-03.jpg
+  source: copper-mine-3.jpg
+  bytes: 8093483
+  md5: 46ce7d218708b16a1cebe32a3edbfd24
+  width: 3859
+  height: 2894
+- site_file: 04.jpg
+  archived: 2026-11-29-parys-mountain-04.jpg
+  source: copper-mine-4.jpg
+  bytes: 14964088
+  md5: 3b3be4d143e8ccbdf8dd948e3f267735
+  width: 3472
+  height: 4624
+- site_file: 05.jpg
+  archived: 2026-11-29-parys-mountain-05.jpg
+  source: copper-mine-6.jpg
+  bytes: 13439983
+  md5: 3f5b4df8fed40d061c8f549eec846ef5
+  width: 3472
+  height: 4624
+- site_file: 06.jpg
+  archived: 2026-11-29-parys-mountain-06.jpg
+  source: copper-mine-5.jpg
+  bytes: 10911551
+  md5: 2aece5be96bd4d91abee10c9dc4c1542
+  width: 4624
+  height: 3472
