@@ -41,11 +41,13 @@
     return a.index - b.index;
   });
 
-  var state = { view: "category", category: "", q: "" };
+  // Timeline is the default view; an explicit ?view=category opts into the
+  // category-grouped layout instead.
+  var state = { view: "timeline", category: "", q: "" };
 
   function readUrl() {
     var params = new URLSearchParams(window.location.search);
-    state.view = params.get("view") === "timeline" ? "timeline" : "category";
+    state.view = params.get("view") === "category" ? "category" : "timeline";
     var category = params.get("category") || "";
     state.category = categories.indexOf(category) === -1 ? "" : category;
     state.q = params.get("q") || "";
@@ -56,7 +58,7 @@
     params.delete("view");
     params.delete("category");
     params.delete("q");
-    if (state.view === "timeline") params.set("view", "timeline");
+    if (state.view === "category") params.set("view", "category");
     if (state.category) params.set("category", state.category);
     if (state.q.trim()) params.set("q", state.q.trim());
     var query = params.toString();
