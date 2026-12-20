@@ -12,12 +12,12 @@ lat: 53.1354
 lng: -4.4153
 summary: A tidal island off Anglesey, walked out to in the rain and dark to reach an old lighthouse modelled on a windmill.
 photos:
-- file: 01.jpg
-  shape: landscape
-  caption: "Emma heading out across the sand flats toward the island, with the lighthouses just visible on the horizon."
 - file: 02.jpg
   shape: portrait
   caption: "Tŵr Mawr and the memorial cross on the hill, caught at dusk, with huge puddles from the rain in the foreground."
+- file: 01.jpg
+  shape: landscape
+  caption: "Emma heading out across the sand flats toward the island, with the lighthouses just visible on the horizon."
 - file: 03.jpg
   shape: portrait
   caption: "Tŵr Mawr up close, in the last of the light."
